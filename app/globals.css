@@ -492,3 +492,37 @@
  margin-left:auto;
  margin-right:auto;
 }
+
+/* A soft highlight travels around each technology card instead of sitting still. */
+@property --tech-border-angle {
+ syntax:'<angle>';
+ inherits:false;
+ initial-value:0deg;
+}
+@keyframes tech-border-travel {
+ to {--tech-border-angle:360deg}
+}
+.portfolio-content .tech-item {
+ border-color:rgba(145,207,242,.13);
+}
+.portfolio-content .tech-item::before {
+ content:'';
+ position:absolute;
+ z-index:2;
+ inset:-1px;
+ padding:1.5px;
+ border-radius:inherit;
+ pointer-events:none;
+ background:conic-gradient(from var(--tech-border-angle),transparent 0 72%,rgba(174,231,255,.18) 82%,rgba(174,231,255,.95) 91%,transparent 100%);
+ -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+ -webkit-mask-composite:xor;
+ mask-composite:exclude;
+ filter:drop-shadow(0 0 7px rgba(126,207,247,.35));
+ animation:tech-border-travel 7s linear infinite;
+}
+.portfolio-content .tech-item:nth-child(2)::before {animation-delay:-1.75s}
+.portfolio-content .tech-item:nth-child(3)::before {animation-delay:-3.5s}
+.portfolio-content .tech-item:nth-child(4)::before {animation-delay:-5.25s}
+.portfolio-content .tech-item:hover {border-color:rgba(151,216,251,.2)}
+.portfolio-content .tech-item:hover::before {animation-duration:4.5s}
+.portfolio-content .tech-item .tech-edge {display:none}
