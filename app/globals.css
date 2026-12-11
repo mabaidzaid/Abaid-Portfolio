@@ -656,3 +656,12 @@
  #services .service-item h3 {min-height:0;margin-bottom:16px;font-size:2.25rem}
  #services .service-details {margin-top:0;padding-top:23px}
 }
+
+/* Make the new professional title read as the primary identity. */
+.role-highlight {
+ font-weight:700;
+ color:#f5fbff;
+ text-shadow:0 0 18px rgba(144,215,247,.18);
+}
+.hero-eyebrow .role-highlight {letter-spacing:.16em}
+.portrait-role.role-highlight {font-weight:700;color:#d9eff8}
