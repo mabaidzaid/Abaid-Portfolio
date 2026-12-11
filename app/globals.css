@@ -532,3 +532,8 @@
 @media(max-width:767px) {
  .about-portrait::before {inset:20px -12px -12px 8px}
 }
+
+/* Keep the longer graduation stat on one line where there is room. */
+@media(min-width:901px) {
+ .about-copy .stat p {max-width:none;white-space:nowrap}
+}
