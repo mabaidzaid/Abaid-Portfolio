@@ -20,7 +20,7 @@ export const generalSkills = [
   { title: 'AI & Integrations', items: ['AI-powered web applications', 'API integration', 'Prompt Engineering', 'Image Classification', 'REST API workflows', 'Automation-oriented websites'] },
 ];
 export const services = [
- { title: 'Custom WordPress Development', description: 'Responsive WordPress websites built with Elementor, WooCommerce, custom functionality, and performance-focused implementation.', tags: ['Custom layouts', 'Elementor', 'WooCommerce', 'Custom features'], icon: 'wordpress' },
+ { title: 'Custom WordPress Development', description: 'Responsive WordPress websites built with Elementor, WooCommerce, and custom functionality.', tags: ['Custom layouts', 'Elementor', 'WooCommerce', 'Custom features'], icon: 'wordpress' },
  { title: 'Frontend Development', description: 'Modern responsive interfaces built with reusable components, clean layouts, and cross-device consistency.', tags: ['React.js', 'Tailwind CSS', 'Responsive UI', 'Interactive components'], icon: 'frontend' },
  { title: 'AI-Powered Web Experiences', description: 'Web experiences that integrate AI-assisted workflows, APIs, intelligent interfaces, and automation-oriented features.', tags: ['AI integrations', 'REST APIs', 'Automation UI', 'Prompt-driven experiences'], icon: 'ai' },
  { title: 'Website QA & Optimization', description: 'Detailed responsive fixes, testing, revision handling, performance improvements, and final delivery preparation.', tags: ['Cross-device QA', 'Debugging', 'Performance review', 'Delivery checks'], icon: 'qa' },
