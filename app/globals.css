@@ -732,7 +732,7 @@
  max-width:340px;
  margin-top:25px;
  color:#abc3d0;
- font-size:.9375rem;
+ font-size:1rem;
  line-height:1.85;
 }
 .footer-main h3 {
@@ -754,7 +754,7 @@
 .footer-contact>span {
  min-height:37px;
  color:#b8ced8;
- font-size:.875rem;
+ font-size:1rem;
  line-height:1.55;
  transition:color .2s,transform .2s;
 }
@@ -770,7 +770,7 @@
  gap:9px;
  margin-top:13px;
  color:#eef9fd;
- font-size:.875rem;
+ font-size:1rem;
  font-weight:600;
  transition:color .2s,transform .2s;
 }
