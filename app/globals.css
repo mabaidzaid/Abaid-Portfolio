@@ -669,3 +669,22 @@
 }
 .hero-eyebrow .role-highlight {letter-spacing:.16em}
 .portrait-role.role-highlight {font-weight:700;color:#d9eff8}
+
+/* Tighten the certifications ending and keep its link cue visibly active. */
+#experience {padding-bottom:52px}
+@keyframes certificate-arrow-loop {
+ 0%,100% {transform:translate3d(0,0,0)}
+ 45% {transform:translate3d(5px,-5px,0)}
+ 65% {transform:translate3d(5px,-5px,0)}
+}
+.certificate>svg:last-child {
+ transform-box:fill-box;
+ transform-origin:center;
+ animation:certificate-arrow-loop 2.4s ease-in-out infinite;
+ filter:drop-shadow(0 0 6px rgba(148,218,248,.18));
+}
+.certificate:nth-of-type(even)>svg:last-child {animation-delay:-1.2s}
+
+@media(max-width:767px) {
+ #experience {padding-bottom:42px}
+}
