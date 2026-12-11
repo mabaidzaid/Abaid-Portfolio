@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Abaidullah Zaid', role: 'Front-End & WordPress Developer',
-  location: 'Lahore, Pakistan', email: 'mabaidullahzaid@gmail.com', phone: '+92 320 861 8616',
+  location: 'Vehari, Pakistan', email: 'mabaidullahzaid@gmail.com', phone: '+92 320 861 8616',
   github: 'https://github.com/mabaidzaid', linkedin: 'https://www.linkedin.com/in/m-abaidullah-zaid786', cv: '/Abaidullah_Zaid_CV.pdf',
 };
 export const stats = [{ value: '10+', label: 'Production websites' }, { value: '2', label: 'Featured applications' }, { value: '2025', label: 'Software engineering graduate' }];
