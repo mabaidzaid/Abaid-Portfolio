@@ -424,3 +424,59 @@
 @media(max-width:430px) {
  .hero-actions .hero-cta,.hero-actions .hero-cv {padding-left:12px!important;padding-right:12px!important;font-size:.75rem}
 }
+
+/* Use one centered hierarchy for every portfolio section heading. */
+.section-header,
+.feedback-section .section-header {
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ gap:9px;
+ margin-bottom:46px;
+ text-align:center;
+}
+.section-header .section-meta {
+ display:flex;
+ flex-direction:row;
+ align-items:center;
+ justify-content:center;
+ gap:12px;
+ padding-top:0;
+ margin-bottom:0;
+}
+.section-header .section-meta .index::before {
+ content:'·';
+ margin-right:12px;
+ color:#668da0;
+}
+.section-header>div:last-child {
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ width:100%;
+}
+.section-header h2 {
+ width:100%;
+ max-width:900px;
+ margin:0 auto;
+ text-align:center;
+}
+.section-header>div>p {
+ max-width:620px;
+ margin:12px auto 0;
+ text-align:center;
+}
+.portfolio-content .section-header::after {
+ left:50%;
+ transform:translateX(-50%);
+ background:linear-gradient(90deg,transparent,rgba(169,230,255,.85),transparent);
+ box-shadow:none;
+}
+
+@media(max-width:767px) {
+ .section-header,
+ .feedback-section .section-header {display:flex;gap:8px;margin-bottom:34px}
+ .section-header .section-meta {justify-content:center;gap:10px;margin-bottom:0}
+ .section-header .section-meta .index::before {margin-right:10px}
+ .section-header>div>p {margin-top:11px}
+}
