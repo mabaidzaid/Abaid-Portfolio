@@ -3,7 +3,7 @@ export const profile = {
   location: 'Vehari, Pakistan', email: 'mabaidullahzaid@gmail.com', phone: '+92 320 861 8616',
   github: 'https://github.com/mabaidzaid', linkedin: 'https://www.linkedin.com/in/m-abaidullah-zaid786', cv: '/Abaidullah_Zaid_CV.pdf',
 };
-export const stats = [{ value: '10+', label: 'Production websites' }, { value: '2', label: 'Featured applications' }, { value: '2025', label: 'Software engineering graduate' }];
+export const stats = [{ value: '10+', label: 'Production websites' }, { value: 'AI', label: 'AI-powered experiences' }, { value: '2025', label: 'Software engineering graduate' }];
 export const technologies = [
   { name: 'WordPress', mark: 'W', type: 'CMS development' }, { name: 'React.js', mark: 'react', type: 'User interfaces' },
   { name: 'Laravel', mark: 'laravel', type: 'Web applications' }, { name: 'Tailwind CSS', mark: 'tailwind', type: 'Responsive styling' },

@@ -526,3 +526,9 @@
 .portfolio-content .tech-item:hover {border-color:rgba(151,216,251,.2)}
 .portfolio-content .tech-item:hover::before {animation-duration:4.5s}
 .portfolio-content .tech-item .tech-edge {display:none}
+
+/* Keep the portrait's offset frame clear of the signature below the image. */
+.about-portrait::before {inset:24px -18px -18px 10px}
+@media(max-width:767px) {
+ .about-portrait::before {inset:20px -12px -12px 8px}
+}
