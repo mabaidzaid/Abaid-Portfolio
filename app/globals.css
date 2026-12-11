@@ -480,3 +480,15 @@
  .section-header .section-meta .index::before {margin-right:10px}
  .section-header>div>p {margin-top:11px}
 }
+
+/* Center the narrower feedback and contact content beneath their headings. */
+.feedback-section .quote-box,
+.feedback-section .quote-controls,
+#contact .contact-details,
+#contact .contact-form,
+#contact .direct-email {
+ width:100%;
+ max-width:860px;
+ margin-left:auto;
+ margin-right:auto;
+}
