@@ -31,6 +31,19 @@ export type Project = {
 };
 export const projects: Project[] = [
   {
+    "id": "success-jackpot",
+    "title": "Success Jackpot",
+    "category": "Digital marketing agency",
+    "stack": "AI Stack",
+    "filters": [
+      "AI Stack"
+    ],
+    "image": "/work/screencapture-192-168-1-26-8080-2026-12-10-11_21_54.png",
+    "thumbnail": "/work/marketing-site-preview.jpg",
+    "width": 1920,
+    "height": 13607
+  },
+  {
     "id": "repair-care-uae",
     "title": "Repair Care UAE",
     "category": "Appliance repair",
