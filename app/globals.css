@@ -870,11 +870,11 @@ html {scroll-padding-top:96px}
  transition:background .28s ease,border-color .28s ease,backdrop-filter .28s ease,box-shadow .28s ease;
 }
 .navigation.is-scrolled {
- background:rgba(0,32,50,.8);
- backdrop-filter:blur(16px);
- -webkit-backdrop-filter:blur(16px);
- border-bottom-color:rgba(158,220,242,.14);
- box-shadow:0 10px 30px rgba(0,12,24,.28);
+ background:rgba(0,24,38,.96);
+ backdrop-filter:blur(20px);
+ -webkit-backdrop-filter:blur(20px);
+ border-bottom-color:rgba(158,220,242,.16);
+ box-shadow:0 12px 32px rgba(0,10,20,.42);
 }
 .navigation-inner {
  display:flex;
