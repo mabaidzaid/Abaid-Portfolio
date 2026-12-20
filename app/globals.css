@@ -880,9 +880,9 @@ html {scroll-padding-top:96px}
  display:flex;
  align-items:center;
  justify-content:space-between;
- width:min(1280px,100%);
+ width:min(1160px,calc(100% - 80px));
  margin:0 auto;
- padding:24px 32px;
+ padding:24px 0;
  gap:25px;
  transition:padding .28s ease;
 }
@@ -893,25 +893,25 @@ html {scroll-padding-top:96px}
 .hero-content {padding-top:132px}
 @media(max-width:1100px) {
  .navigation {padding:0}
- .navigation-inner {padding:22px 28px;gap:20px}
+ .navigation-inner {width:min(1160px,calc(100% - 64px));padding:22px 0;gap:20px}
 }
 @media(min-width:768px) and (max-width:991px) {
  .navigation {padding:0}
- .navigation-inner {padding:20px 24px}
+ .navigation-inner {width:min(1160px,calc(100% - 64px));padding:20px 0}
 }
 @media(max-width:767px) {
  html {scroll-padding-top:84px}
  .section {scroll-margin-top:80px}
  .navigation {padding:0}
- .navigation-inner {padding:16px 22px;gap:13px}
+ .navigation-inner {width:calc(100% - 32px);padding:16px 0;gap:13px}
  .navigation.is-scrolled .navigation-inner {padding-top:12px;padding-bottom:12px}
  .hero-content {padding-top:116px}
 }
 @media(max-width:480px) {
  .navigation {padding:0}
- .navigation-inner {padding-left:16px;padding-right:16px}
+ .navigation-inner {width:calc(100% - 32px);padding-left:0;padding-right:0}
 }
 @media(max-width:374px) {
  .navigation {padding:0}
- .navigation-inner {padding:14px 16px;gap:10px}
+ .navigation-inner {width:calc(100% - 32px);padding:14px 0;gap:10px}
 }
